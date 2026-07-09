@@ -3,3 +3,6 @@ def login():
 
 def logout():
     pass
+
+def register():
+    pass
